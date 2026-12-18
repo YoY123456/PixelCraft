@@ -1,0 +1,8 @@
+{
+  "name": "pixelcraft-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small 2D block-world multiplayer game prototype",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"ws": "^8.18.0"}
+}
